@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms in html</title>
+</head>
+<body>
+    <h1>forms in html </h1>
+    <form action="/submit.php">
+        <div>
+            <label for="name">name</label>
+            <input type="text" placeholder="enter name" required>
+        </div>
+
+        <div>
+            <label for="telephone number">telephone number</label>
+            <input type="tel" placeholder="enter telephone number" required>
+        </div>
+        <div>
+            <label for="email"> email </label>
+            <input type="email" placeholder="enter email" required>
+
+        </div>
+        <div>
+            <label for="paasword">password</label>
+            <input type="password" placeholder="enter password" required>
+
+        </div>
+        <div>
+            <label for="dob">date of birth</label>
+            <input type="date" required>
+        </div>
+        <div>
+            <label for="gender">gender</label>
+            <select id="gender" required>
+                <option value="" disabled selected>select gender</option>
+                <option value="male">male</option>
+                <option value="female">female</option>
+            </select>
+        </div>
+        <p>subscripstion plan</p>
+        <input value="bronze" type="radio" name="subscription"><label for="bronze">bronze</label>
+        <input value="silver" type="radio" name="subscription">
+        <label for="silver">silver</label>
+        </div>
+        <div>
+            <input type="checkbox" id="terms" required>
+            <label for="terms">i agree to terms and conditions </label>
+        </div>
+        <div>
+            <label for="comments">comments</label>
+            <textarea id="comments" placeholder="enter your comments" rows="5"></textarea>
+        </div>
+        <div>
+            <button type="submit">submit</button>
+        </div>
+    </form>
+</body>
+</html>
